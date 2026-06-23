@@ -1,0 +1,19 @@
+# Block node modules across the entire project
+**/node_modules/
+
+# Block environment variables secrets across all modules
+**/.env
+**/.env.local
+**/.env.production
+**/.env.development
+
+# Block build logs and distribution outputs
+**/dist/
+**/build/
+*.log
+
+# System files & IDE cache settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
